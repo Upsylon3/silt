@@ -1,0 +1,8 @@
+# generators/generate.py and the models it imports
+numpy>=2.0
+scipy>=1.14
+pillow>=10.0
+# site/build_site.py
+markdown>=3.5
+# reference/revise_reference.py rebuilds the PDF annex
+pymupdf>=1.24

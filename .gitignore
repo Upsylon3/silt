@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# The Pages site is built by CI from the repository
+_site/
+
+# Generated on every run of generators/generate.py for a quick visual check
+generators/terrain-check.png
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
