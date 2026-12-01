@@ -1,0 +1,50 @@
+name: Checks
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  canon:
+    name: Canon, atlas and site
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check the atlas against the master text
+        run: python generators/check_canon.py
+
+      # build.py only inlines the atlas code and planet.json into the page, so
+      # a stale reference/Silt-Atlas.html means a build was not committed.
+      - name: The committed atlas matches its sources
+        run: |
+          python generators/build.py
+          git diff --exit-code --stat -- reference/Silt-Atlas.html
+
+      - name: Build the site
+        run: |
+          python -m pip install --quiet "markdown>=3.5"
+          python site/build_site.py
+
+  conventions:
+    name: Conventional Commit title
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the pull-request title
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if ! printf '%s' "$TITLE" | grep -Eq '^(feat|fix|docs|chore|refactor|perf|test|build|ci|style|revert)(\([a-z0-9-]+\))?!?: .+'; then
+            echo "The title must follow Conventional Commits, for example 'feat(atlas): add the trade winds': $TITLE" >&2
+            exit 1
+          fi
