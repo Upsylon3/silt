@@ -2,6 +2,12 @@
 
 Notable changes to the Silt setting, its atlas and its site. Dates are when a change reached `main`.
 
+## Unreleased
+
+### Setting
+
+- **Nereth Heat Steps and the long floors.** Shared nurseries heated by the return water of the terrace heat loops: a floor warm at one end and cool at the other, where young of all three forms meet on the middle floor, and the cold floor call that puts a nursery ahead of every workshop on the loop. New subsection under “Darkward settlement networks”.
+
 ## 2026-12-01 · First publication
 
 The project moves into a repository and onto GitHub Pages at https://upsylon3.github.io/silt/.
