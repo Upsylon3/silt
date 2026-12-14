@@ -6,6 +6,10 @@ Notable changes to the Silt setting, its atlas and its site. Dates are when a ch
 
 ### Setting
 
+- **Light deeds.** A household can own a strip of direct light that crosses another property, and the Archive keeps the deeds; a one-brick parapet and the net-menders’ cellar. New subsection under “Veirnith”, replacing the standalone weekly proposal section.
+- **The cold receiving room.** Documents from the cold reaches warm in a sealed room before they are opened, and the stains that rule makes readable show that someone has been using an abandoned escarpment tower. New subsection under “Veirnith”.
+- **Decks that travelled.** Mobile communities lifted their crossing decks and took the planks with them, leaving the posts; such posts under a Veirnith lane, the Last Plank. New subsection under “The Inner Sea and the Shore of Return”.
+- **The Thesir seed court.** Households bank their grain line for one circuit, about 540 years, and the graders keep it alive with sowings, notching the turned ones. New subsection under “Industry and biotechnology”.
 - **Nereth Heat Steps and the long floors.** Shared nurseries heated by the return water of the terrace heat loops: a floor warm at one end and cool at the other, where young of all three forms meet on the middle floor, and the cold floor call that puts a nursery ahead of every workshop on the loop. New subsection under “Darkward settlement networks”.
 - **The dust line at Sarn Exchange.** The salt works’ fixed dust plume and the boundary the town drew once, the rinse court and salt-wheeze, the recess-tender’s rod and the raise-pipe that silences a crew, and the open quarrel over rinse water with the cistern council. New subsection under “Salt, ore and fuel”; the anatomy paragraph now gives the height of the breathing recesses.
 
