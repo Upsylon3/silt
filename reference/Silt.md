@@ -89,6 +89,14 @@ The earliest working dates for repeated gathering are **about 20,000–14,000 ye
 
 By **about 14,000–6,000 years ago**, some custodians stayed year-round. They tended gardens, reopened drains between visits and maintained stores whose contents belonged to several households. Other families remained mobile. Depositing a share at a spring court gave a traveler proof of what they could draw later. Someone who had no permanent plot could still have a recognized claim to water and refuge. This gave the early courts reasons to keep both records and roads. From **about 9,000 years ago**, the paired routes carried versions of these practices around the belt.
 
+#### Decks that travelled
+
+A mobile community took its crossings with it. A wetland crossing was a causeway of driven posts and socketed crosspieces carrying a deck of stout, seasoned planks that could be levered out. When the community moved on, it lifted the deck and carried the planks to the next crossing, and left the cheap supports in the wet ground. Receiving crews paid for planks by weight, so a district’s first causeway accounts list new posts, new crosspieces and a payment for carrying, but no planks bought.
+
+Supports like these lie under a lane in Veirnith. A repair crew uncovered seven black posts in pairs, their crosspieces holding empty sockets with lever marks beside them, running under a municipal storehouse toward the place where the city’s oldest survey ends the lane at a reed bed. Older residents call the lane **the Last Plank**. The survey can be right for its own time, since the deck may already have gone when it was drawn. It is open which way the planks went, and whether the households on the departure roll are those on the receiving district’s first occupation roll. If they are, the posts are a small, concrete precedent for what a staged departure from the city would require.
+
+Waterlogged, oxygen-poor sediment preserves wood long after exposed decking has decayed, and excavated timbers shrink and split as they dry, so the crew kept the posts wet. [Historic England, *Waterlogged Wood*](https://historicengland.org.uk/images-books/publications/waterlogged-wood/)
+
 #### The promise and the pilgrimage
 
 **The Shore of Return** is the name later pilgrims gave the Inner Sea basin. In one widely told version, the promise is that a returning traveler will be given water, shelter and a hearing. The promise is renewed by whoever maintains the spring, berth or store. The old **Elemental Path** turns that obligation into public ritual by asking what a person took, what they left, and who can still return after them. Some leaders call the whole basin sacred. Others place its sanctity in specific springs, passages, graves and rights of hospitality. Mobile families still make pilgrimages to sites their ancestors only ever visited intermittently.
@@ -377,6 +385,20 @@ The atlas’s **Section** crosses the city on a staggered line from the upper st
 - The **Keepers’ passages** run about 22 m down from the House of Measures to the gate chamber and the lower terraces. The **older pressure channel** that wakes the lower survey station runs about 19 m down.
 
 Light is the city’s scarcest public good. The star stands due west, and at most it climbs **4.3–7.2°** above the geometric horizon, depending on the phase of the swing. The starward ridge rises to **612 m**. At the star’s highest it shades **2.3–4.0 km** of ground behind its face. The streets of the Cliff wards see the star on at most **15 days** a year. The old crossing sees it on about **56 of 110 days**, but persistent cloud and fog off the Sound hide it on most of those, so the city lives by diffuse light. The surface wind blows lightward, in off the Sound and up the valley. Air towers and shafts draw it into the ventilation trunks, and the ridge’s darkward face catches the rain.
+
+#### Light deeds
+
+Because direct light reaches most of the city only at a grazing angle, Veirnith treats a strip of it as property. A household can hold a **light deed** to a strip of direct light that crosses somebody else’s property. The deed names the strip’s line and the window or bench it falls on. The National History Archive keeps the deeds, and anyone who would build into a strip’s path must petition it. On a high outlying terrace with a fixed sightline to the star, a mason asked to raise a parapet by the width of one brick. The parapet would leave five windows lit but darken a cellar workshop, where net-menders use the hard shadows of the low light to find missed knots. Cahleth traced the overlooked sixth line on the deed and drew a one-brick gap that kept the strip, and the parapet went ahead. The workshop’s light belongs to everyone who works there, and the Archive’s deed form allows a single owner, so whose light it is remains open.
+
+At a stellar elevation of 5°, raising a wall by 10 cm lengthens its shadow by about **1.14 m** across level ground (0.1 m ÷ tan 5°). One brick can take a slit window’s light while the windows above stay lit.
+
+#### The cold receiving room
+
+The National History Archive keeps a sealed **receiving room** for documents brought in from the colder reaches of the twilight belt. Couriers hand over their cases unopened, and staff keep them closed until the next work period, so that the contents warm before they meet the Archive’s humid air. Cold sheets opened at once gather condensation and stain. The rule also makes old stains readable: a wetted sheet shows a pale patch with a dark, irregular rim, and sheets wetted together share a pattern.
+
+Cahleth relied on it when a case of inventories came in from a monitoring tower on the darkward escarpment, recorded as abandoned with no surviving occupants. The sheets carried separate stain patterns in groups, and a folded inventory had left a clean rectangle on the sheet beneath it, so someone had rearranged the stack between wettings. The tower’s floor and roof were dry, but its lower room had a stove with loose ash. The previous survey had recorded the entrance as obstructed and never gone in. Cahleth requested the survey’s field notes and every recorded issue of fuel to the escarpment stations. Who has been using the tower, and why, remains open.
+
+Cold material collects water when the dew point of the air around it is above its surface temperature. A cold store warmed again and again, by occupants, outside air or a stove, can wet absorbent records each time. Leaks and spills can leave similar marks, so the stains show where to look, not who was there.
 
 ### Politics and belief
 
@@ -729,6 +751,14 @@ The Fahri breed, bank and ship living stock as carefully as seed. Six towns lead
 | Dareth | Cold storage biology | Cold-adapted ferments and curing cultures for perishables held in the city’s cold chambers. |
 | Ildren | Shellfish and mat nurseries | Nursery beds for shoreline mats and filter-feeding stock along the sheltered island channels. |
 
+#### The Thesir seed court
+
+Thesir’s banked lines are deposits as well as a store. A travelling household that leaves Thesir banks its own grain line at the **seed court**, in a fired jar sealed with pitch and tagged in relief script with the household’s sign. Its descendants claim the line when the circuit brings them back, about **540 years** later: one circuit, reckoned at 560–600 years, less the household’s stay. No one who made a deposit lives to see it claimed. The jars wait in the ice vaults at Thesir Ice Quays and come up on the cold train.
+
+Seed does not keep that long, so the court’s **graders** sow a line out whenever its germination falls below 85% of its banked value, and return fresh seed to the ice. The sowing book records each sowing’s circuit year, field and plant count, the weight harvested and the weight returned. A sowing that falls due in the other half of the swing, when Thesir’s warm season is short and bright and early-ripening plants set the most seed, is a **turned sowing**, and it is notched in the margin. A grader may hold a line in the ice rather than turn it again, and note why. A returning household gets its line back ripening a little earlier than its ancestors’ did, made up by weight for poor germination, as the market grades all seed by viable sowing mass. A household that stays some fifty years sows it back toward its own half. Graders are never called keepers, which keeps them apart from the Keepers of the Measure and the long-floor keepers of Nereth.
+
+With barley’s published constants, the Ellis–Roberts viability equation gives seed dried to about 10% moisture and held at −15 °C a loss of one probit of viability about every **107 years**. Falling from 95% to 85% takes about **65 years**, so a line is sown out **eight or nine times** in a 540-year wait. The constants are fitted above 0 °C, so this is an extrapolation. With at least 200 plants a sowing, genetic drift costs about 0.25% of heterozygosity each time, about 2% in all, so selection under each sowing’s season matters more. Near periapsis the starlight is about **1.22×** its value near apoapsis, with an eccentricity near 0.05. Drying sheds on the lit ground do not reach the 5–7% moisture of modern genebanks, which would make sowings rare. The vaults need no machinery, because permanently frozen ground lies a few hundred kilometres darkward of the fields. [Ellis & Roberts (1980), *Annals of Botany* 45: 13–30](https://doi.org/10.1093/oxfordjournals.aob.a085797) · [FAO (2014), *Genebank Standards*](https://www.fao.org/3/i3704e/i3704e.pdf)
+
 ### Freight
 
 Freight moves by **rail**, **sea routes**, **ice lines** over the shelf and the darkward ice, **pass roads**, and the **local roads and boats** that reach the smaller places. The atlas adds one long line the network lacked: the **Dareth ice line**, which runs from Velan Iceworks to Dareth’s freight line at Kelvar. The Ruveth rail compact keeps its shelters through the long empty sections. Every commodity moves from surplus to deficit by the cheapest route, and sea freight costs about a third of rail freight per tonne-kilometre.
@@ -971,16 +1001,10 @@ The **Office of Measure** is the authority chartered to set and audit environmen
 
 The submerged junction and the darkward coast give the public decision a material cost. Continuing to favor the city places the freshwater seepage and food economy of other Fahri communities at risk. Restoring the downstream flow makes the old water budget visible and forces Veirnith to choose between contraction, newly negotiated supplies and relocation from some wards. The manuscript can reveal the physical answers in stages while leaving the public choice to its characters.
 
-## Weekly proposal · The right to a strip of light
-
-A household can hold a deed to a low-angle strip of direct light that crosses another property. A mason’s small parapet extension would leave five windows lit but cut light from a cellar workshop where Fahri use hard shadows to find missed knots in nets. Cahleth traces the overlooked sixth line on a deed and draws a one-brick gap that lets the parapet proceed. The workshop’s shared use of the light does not fit neatly into the Archive’s single-owner form.
-
-At a stellar elevation of 5°, a 10 cm rise extends a shadow by about 1.14 m along level ground. The scene is placed on a high outlying terrace with the necessary fixed sightline. The follow-up idea is that the original deed’s hidden line ends at a drawing of the net frame. This is a standalone proposal from the weekly brief and awaits author adoption.
-
 ## Sources
 
 - Original draft, author direction, serialized continuation and in-world survey.
 - Worldbuilding reference PDF, *Silt: Planetary climate, living systems, and Fahri ancestry* (`reference/Silt_Worldbuilding_Reference.pdf`): orbit, seasons, routes, crops, society and Fahri ancestry. It is now the science annex to this file, revised to match it.
 - Species design brief, atlas specification and concept images.
-- Weekly brief, the light-rights proposal, the long-floor proposal (adopted into “Nereth Heat Steps and the long floors”) and the dust-line proposal (adopted into “The dust line at Sarn Exchange”).
+- Weekly brief and its adopted proposals: the light-rights proposal (“Light deeds”), the cold-records proposal (“The cold receiving room”), the travelling-bridge proposal (“Decks that travelled”), the long-floor proposal (“Nereth Heat Steps and the long floors”), the dust-line proposal (“The dust line at Sarn Exchange”) and the seed-court proposal (“The Thesir seed court”).
 - Earth analogues for a collapse scarp, an elongated tectonic lake basin, and surface area. [NPS Molokaʻi geodiversity atlas](https://www.nps.gov/articles/nps-geodiversity-atlas-kalaupapa-national-historical-park-hawaii.htm) · [USGS Baikal rift study](https://pubs.usgs.gov/publication/70024528) · [EPA Great Lakes physical features](https://19january2021snapshot.epa.gov/greatlakes/physical-features-great-lakes_.html)
