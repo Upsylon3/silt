@@ -13,6 +13,10 @@ Notable changes to the Silt setting, its atlas and its site. Dates are when a ch
 - **Nereth Heat Steps and the long floors.** Shared nurseries heated by the return water of the terrace heat loops: a floor warm at one end and cool at the other, where young of all three forms meet on the middle floor, and the cold floor call that puts a nursery ahead of every workshop on the loop. New subsection under “Darkward settlement networks”.
 - **The dust line at Sarn Exchange.** The salt works’ fixed dust plume and the boundary the town drew once, the rinse court and salt-wheeze, the recess-tender’s rod and the raise-pipe that silences a crew, and the open quarrel over rinse water with the cistern council. New subsection under “Salt, ore and fuel”; the anatomy paragraph now gives the height of the breathing recesses.
 
+### Atlas
+
+- **The port ranking no longer changes between runs.** `generate.py` summed each port's throughput in an order that changed with every Python run, so regenerating the planet could reorder ports with equal totals and break the port-table check. Ports are now summed in a fixed order, and ports with the same total rank by name, so Avar Quays now comes before Veirnith Outer Quays in the port table. Three throughputs that sat on a rounding edge are now fixed at Tavren 39.51, Ashren 36.53 and Veirnith 32.01 Mt.
+
 ## 2026-12-01 · First publication
 
 The project moves into a repository and onto GitHub Pages at https://upsylon3.github.io/silt/.
