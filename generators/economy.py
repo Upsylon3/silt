@@ -742,10 +742,14 @@ def summarize(E, sites, realms, corridors, glon, glat):
             frm, to = (e['a'], e['b']) if v > 0 else (e['b'], e['a'])
             sea_out[(frm, c)] = sea_out.get((frm, c), 0)+abs(v)
             sea_in[(to, c)] = sea_in.get((to, c), 0)+abs(v)
+    # Sum in a fixed order: set order follows string hashing, which changes with every Python run.
     ports = {}
-    for (site, c) in set(sea_in) | set(sea_out):
+    for (site, c) in sorted(set(sea_in) | set(sea_out)):
         ports[site] = ports.get(site, 0)+max(sea_in.get((site, c), 0), sea_out.get((site, c), 0))
-    ports = [dict(site=k, total=round(v, 2)) for k, v in sorted(ports.items(), key=lambda kv: -kv[1])]
+    # Settle floating-point noise before ranking, so equal totals rank by name and a total on a
+    # rounding edge rounds the same way on every machine.
+    ports = {k: round(v, 9) for k, v in ports.items()}
+    ports = [dict(site=k, total=round(v, 2)) for k, v in sorted(ports.items(), key=lambda kv: (-kv[1], kv[0]))]
     districts = []
     for (name, anchors, reach, text), mask in zip(IRRIGATION, E['masks']):
         field = nd.gaussian_filter(np.pad(mask.astype(float), 2), .6)

@@ -789,8 +789,8 @@ Freight moves by **rail**, **sea routes**, **ice lines** over the shelf and the 
 | Keth Landing | 53.5 |
 | Inlet Watch | 53.4 |
 | Varan Hook | 51.1 |
-| Veirnith Outer Quays | 42.1 |
 | Avar Quays | 42.1 |
+| Veirnith Outer Quays | 42.1 |
 | Tavren | 39.5 |
 
 The main flows:
