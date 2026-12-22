@@ -6,6 +6,7 @@ Notable changes to the Silt setting, its atlas and its site. Dates are when a ch
 
 ### Setting
 
+- **The watch knock.** Veirnith marks each change of watch with a pressure pulse struck into its water mains and felt through the pads: the low and rising knocks of the rest watch, knock stones, the knock breath, ward knock tables of arrival lags, and the strikers’ knock book, which shows when the water has changed its road. New subsection under “Veirnith”.
 - **Light deeds.** A household can own a strip of direct light that crosses another property, and the Archive keeps the deeds; a one-brick parapet and the net-menders’ cellar. New subsection under “Veirnith”, replacing the standalone weekly proposal section.
 - **The cold receiving room.** Documents from the cold reaches warm in a sealed room before they are opened, and the stains that rule makes readable show that someone has been using an abandoned escarpment tower. New subsection under “Veirnith”.
 - **Decks that travelled.** Mobile communities lifted their crossing decks and took the planks with them, leaving the posts; such posts under a Veirnith lane, the Last Plank. New subsection under “The Inner Sea and the Shore of Return”.
